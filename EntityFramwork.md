@@ -1,0 +1,1 @@
+EF is located to ProjectName\packages\EntityFramework.6.2.0\lib\net45 as EntityFramework.dll
