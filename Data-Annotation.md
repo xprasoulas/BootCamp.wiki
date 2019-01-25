@@ -1,12 +1,14 @@
-`[DatabaseGenerated[DatabaseGeneratedOption.None]]//non auto increment property`
+[DatabaseGenerated[DatabaseGeneratedOption.None]]//non auto increment property
 
-`public int ID`
+public int ID
+
+***
 
 
-`[Display(Name ="Realesed Date")]`
+[Display(Name ="Realesed Date")]
 
-`[DataType(DataType.Date)]`
+[DataType(DataType.Date)]
 
-`[DisplayFormat(DataFormatString = "{0:yyyy-MM-dd}", ApplyFormatInEditMode = true)] //bring time that was edit with`
+[DisplayFormat(DataFormatString = "{0:yyyy-MM-dd}", ApplyFormatInEditMode = true)] //bring time that was edit with
 
-`public DateTime RealeseData { get; set; }`
+public DateTime RealeseData { get; set; }
