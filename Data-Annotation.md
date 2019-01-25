@@ -16,4 +16,5 @@ public DateTime RealeseData { get; set; }
 ***
 [Required]
 [Display(Name = "Email")]
+
 public string Email { get; set; }
